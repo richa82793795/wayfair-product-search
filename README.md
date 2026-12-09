@@ -75,7 +75,7 @@ The hybrid weight (alpha = 0.8) was chosen on a separate dev split (70% of queri
 
 ## How to run
 
-1. Open `notebook.ipynb` in Google Colab (a T4 GPU makes encoding take ~3 minutes).
+1. Open ``wayfair_product_search.ipynb.ipynb` in Google Colab (a T4 GPU makes encoding take ~3 minutes).
 2. Run all cells. The notebook clones the WANDS repo, builds the text, runs the evaluation, and launches the Gradio demo.
 
 ```
